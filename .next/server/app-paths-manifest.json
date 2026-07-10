@@ -1,0 +1,7 @@
+{
+  "/(dashboard)/messages/page": "app/(dashboard)/messages/page.js",
+  "/(dashboard)/bookmarks/page": "app/(dashboard)/bookmarks/page.js",
+  "/(dashboard)/settings/page": "app/(dashboard)/settings/page.js",
+  "/(dashboard)/notifications/page": "app/(dashboard)/notifications/page.js",
+  "/(dashboard)/feed/page": "app/(dashboard)/feed/page.js"
+}
